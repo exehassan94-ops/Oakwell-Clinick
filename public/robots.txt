@@ -1,0 +1,3 @@
+# Oakwell Clinic is a fictional clinic used as a portfolio demonstration.
+User-agent: *
+Disallow: /

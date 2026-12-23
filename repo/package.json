@@ -1,0 +1,33 @@
+{
+  "name": "orbyte-server",
+  "version": "0.2.0",
+  "keywords": ["http", "http-server", "web-server", "nodejs", "tcp", "routing", "middleware"],
+  "license": "MIT",
+  "description": "An independent HTTP/1.1 server engine built on TCP sockets.",
+  "homepage": "https://orbyte-qs8g.onrender.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exehassan94-ops/Orbyte.git"
+  },
+  "bugs": {
+    "url": "https://github.com/exehassan94-ops/Orbyte/issues"
+  },
+  "type": "module",
+  "exports": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "files": [
+    "src/**/*.js",
+    "src/index.d.ts"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "benchmark": "node scripts/benchmark.js",
+    "test:package": "node scripts/check-package.js",
+    "test:types": "node scripts/check-package.js --types",
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "dev": "node playground/server.js"
+  }
+}

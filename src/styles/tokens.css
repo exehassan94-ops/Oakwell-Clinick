@@ -1,0 +1,41 @@
+/* Design tokens. The four brand colours are defined once; every other value is a tint of them. */
+:root {
+  /* Brand palette */
+  --color-paper: #f8f7f4;
+  --color-ink: #252925;
+  --color-sage: #526b5b;
+  --color-line: #dddcd6;
+
+  /* Tints derived from the palette */
+  --color-ink-soft: #545954;      /* secondary text, 6.6:1 on paper */
+  --color-sage-dark: #435849;     /* primary button hover */
+  --color-sage-wash: #e9ede9;     /* subtle sage fills */
+  --color-paper-deep: #f1efea;    /* alternate section background */
+  --color-surface: #ffffff;       /* form panel */
+  --color-control: #858a84;       /* form control borders, 3:1 on white */
+  --color-error: #9c3b2b;         /* validation messages, 6.4:1 on white */
+
+  /* Typography */
+  --font-sans: "Manrope Variable", "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Lora Variable", "Lora", Georgia, "Times New Roman", serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --text-lg: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  --text-h3: clamp(1.1875rem, 1.1rem + 0.35vw, 1.375rem);
+  --text-h2: clamp(1.75rem, 1.4rem + 1.5vw, 2.625rem);
+  --text-h1: clamp(2.25rem, 1.6rem + 2.7vw, 3.75rem);
+
+  /* Spacing and layout */
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --grid-gap: clamp(1.25rem, 2.6vw, 2.5rem);
+  --section-space: clamp(4.5rem, 3rem + 6vw, 8rem);
+  --container: 75rem;
+  --header-height: 4.5rem;
+
+  /* Shape and motion */
+  --radius: 3px;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --duration: 200ms;
+}
